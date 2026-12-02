@@ -1,4 +1,3 @@
-
 use laravel::prelude::*;
 use serde::Serialize;
 

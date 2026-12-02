@@ -1,2 +1,2 @@
-pub mod welcome;
 pub mod projects;
+pub mod welcome;
